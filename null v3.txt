@@ -1,0 +1,37 @@
+-- Khi to Library Giao din phong cách KRNL
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com"))()
+local Window = Library.CreateLib("NULL X VNG - EXECUTOR PRO", "DarkTheme")
+
+-- TAB 1: DANH SÁCH SCRIPT CA BN (Nh các Tab trong KRNL)
+local Tab1 = Window:NewTab("Scripts Tab")
+local Section1 = Tab1:NewSection("Blox Fruits Scripts")
+
+Section1:NewButton("Soverin Hub (Link Anotepad)", "Chy script chính ca bn", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com"))()
+end)
+
+Section1:NewButton("Redz Hub (Ph bin)", "Script farm cc mt", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com"))() -- Link gc ca bn
+end)
+
+-- TAB 2: CÔNG C H THNG (Ging menu Settings ca KRNL)
+local Tab2 = Window:NewTab("H Thng")
+local Section2 = Tab2:NewSection("Tính nng Executor")
+
+Section2:NewButton("Ly Key Null X (Get Key)", "Sao chép link ly key nhanh", function()
+    setclipboard("https://key.nullx.io") -- Thay link get key chính xác ca bn vào ây
+    print("ã copy link ly Key vào b nh tm!")
+end)
+
+Section2:NewButton("Rejoin Server", "Thoát và vào li server ngay lp tc", function()
+    game:GetService("TeleportService"):Teleport(game.PlaceId, game:GetService("Players").LocalPlayer)
+end)
+
+Section2:NewSlider("FPS Cap", "Kéo  tng gii hn FPS", 240, 60, function(s)
+    setfpscap(s)
+end)
+
+-- TAB 3: THÔNG TIN
+local Tab3 = Window:NewTab("Thông Tin")
+Tab3:NewSection("Phiên bn: 1.0.1 (VNG Edition)")
+Tab3:NewSection("Ngi s hu: Null X Team")
